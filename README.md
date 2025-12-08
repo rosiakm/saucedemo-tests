@@ -15,17 +15,18 @@ This project was created for learning purposes and to demonstrate best practices
   - Logback (SLF4J)
 
 ✅ Project Structure
-src
- ├── main
- │   └── java
- │       ├── base        → driver setup and test base
- │       ├── helpers     → ConfigLoader
- │       ├── pages       → Page Object Model
- │       └── steps       → test steps layer
- │
- └── test
-     └── java
-         └── tests       → JUnit test classes
+
+      src
+       ├── main
+       │   └── java
+       │       ├── base        → driver setup and test base
+       │       ├── helpers     → ConfigLoader
+       │       ├── pages       → Page Object Model
+       │       └── steps       → test steps layer
+       │
+       └── test
+           └── java
+               └── tests       → JUnit test classes
 
 ✅ Running Tests
 ▶️ Run all tests:
